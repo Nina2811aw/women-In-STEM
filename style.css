@@ -1696,3 +1696,144 @@ footer a:hover { color: rgba(255,255,255,0.7); }
   .nav-links { gap: 1rem; }
   .nav-links a { font-size: 0.74rem; letter-spacing: 0; }
 }
+
+/* ─── TESTIMONIALS / SPEECH BUBBLES ─── */
+#voices { min-height: auto; }
+
+.quote-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2.5rem 2rem;
+  align-items: start;
+}
+/* a single quote shouldn't stretch across the whole page */
+.quote-grid:has(> .quote-card:only-of-type) { max-width: 820px; }
+
+.quote-card {
+  --accent: var(--coral);
+  --tint: rgba(229,98,60,0.09);
+  margin: 0;
+  display: flex; flex-direction: column;
+}
+.quote-card:nth-of-type(3n+2) { --accent: var(--blue);  --tint: rgba(0,74,173,0.07); }
+.quote-card:nth-of-type(3n+3) { --accent: var(--amber); --tint: rgba(245,139,41,0.11); }
+.quote-card[data-accent="coral"] { --accent: var(--coral); --tint: rgba(229,98,60,0.09); }
+.quote-card[data-accent="blue"]  { --accent: var(--blue);  --tint: rgba(0,74,173,0.07); }
+.quote-card[data-accent="amber"] { --accent: var(--amber); --tint: rgba(245,139,41,0.11); }
+
+/* the bubble */
+.quote-bubble {
+  position: relative;
+  margin: 0 0 1.6rem;
+  padding: 2.4rem 2rem 1.9rem;
+  background: linear-gradient(160deg, var(--tint) 0%, var(--light) 65%);
+  border-top: 4px solid var(--accent);
+  border-radius: 4px;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.quote-card:hover .quote-bubble {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px rgba(0,0,0,0.08);
+}
+/* big decorative quotation mark */
+.quote-bubble::before {
+  content: '\201C';
+  position: absolute;
+  top: 0.4rem; left: 1.4rem;
+  font-family: 'Playfair Display', serif;
+  font-size: 4.5rem;
+  line-height: 1;
+  color: var(--accent);
+  opacity: 0.25;
+  pointer-events: none;
+}
+/* the tail, pointing down to the person */
+.quote-bubble::after {
+  content: '';
+  position: absolute;
+  bottom: -14px; left: 2.1rem;
+  width: 28px; height: 28px;
+  background: var(--light);
+  transform: rotate(45deg);
+  border-radius: 0 0 4px 0;
+}
+.quote-bubble p {
+  position: relative;
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: var(--dark);
+}
+
+/* the person below the bubble */
+.quote-person {
+  display: flex; align-items: center; gap: 0.85rem;
+  padding-left: 1.6rem;
+}
+.quote-avatar {
+  width: 46px; height: 46px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent), var(--slate));
+  color: var(--white);
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: 1rem;
+  overflow: hidden;
+}
+.quote-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.quote-meta { display: flex; flex-direction: column; line-height: 1.35; }
+.quote-meta strong {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  color: var(--blue);
+}
+.quote-meta span { font-size: 0.78rem; color: #888; }
+
+@media (max-width: 600px) {
+  .quote-grid { grid-template-columns: 1fr; gap: 2rem; }
+  .quote-bubble { padding: 2.2rem 1.4rem 1.6rem; }
+  .quote-bubble::before { left: 1rem; font-size: 4rem; }
+  .quote-bubble::after { left: 1.6rem; }
+  .quote-bubble p { font-size: 0.98rem; }
+  .quote-person { padding-left: 1rem; }
+}
+
+/* ─── SECTION RHYTHM (updated for the new testimonials section) ───
+   home · event · past · voices · media · mission · role models · partners · get involved · about
+   light  white  light  white   light  white     light         white      light          white
+   Cards always take the opposite tone of their section.                                     */
+#home         { background: var(--light); }
+#event        { background: var(--white); }
+#past         { background: var(--light); }
+#voices       { background: var(--white); }
+#media        { background: var(--light); }
+#mission      { background: var(--white); }
+#role-models  { background: var(--light); }
+#partners     { background: var(--white); }
+#get-involved { background: var(--light); }
+#about        { background: var(--white); }
+
+/* media on light → white cards */
+.media-card { background: linear-gradient(160deg, var(--tint) 0%, var(--white) 65%); }
+.media-card::before { background: var(--light); }
+
+/* mission on white → light stat cards */
+.mission-stat { background: var(--light); }
+
+/* role models on light → white cards */
+.rm-card { background: linear-gradient(160deg, var(--rm-tint) 0%, var(--white) 60%); }
+.rm-card__fact { background: var(--light); }
+.rm-card__avatar { border-color: var(--light); }
+.rm-thumb { background: var(--white); }
+
+/* partners on white → light tiles */
+.partner-tile { background: var(--light); }
+
+/* get involved on light → white cards */
+.involve-card { background: linear-gradient(160deg, var(--tint) 0%, var(--white) 65%); }
+
+/* about on white → light contact block */
+.contact-block { background: var(--light); }
