@@ -253,17 +253,6 @@ const roleModels = [
     link: 'https://www.uni-stuttgart.de/en/press/experts/Prof.-Dr.-Miriam-Schulte/'
   },
   {
-    name: 'Sabine Ludwigs',
-    years: '',
-    era: 'today',
-    field: 'Polymer Chemistry & Materials',
-    role: 'Professor, Structure and Properties of Polymeric Materials, University of Stuttgart',
-    accent: 'coral',
-    bio: 'Sabine Ludwigs researches semiconducting polymers for organic electronics and soft robotics. She studies how a molecule\'s design shapes its optical and electronic properties, and how ions move through these materials, which lays groundwork for bioelectronics and wearable medical devices.',
-    fact: 'Before coming to Stuttgart she led a DFG Emmy Noether research group in Freiburg. She is also an associate editor of the journal Macromolecules.',
-    link: 'https://en.wikipedia.org/wiki/Sabine_Ludwigs'
-  },
-  {
     name: 'Katharina Hölzle',
     years: '',
     era: 'today',
@@ -275,15 +264,147 @@ const roleModels = [
     link: 'https://www.uni-stuttgart.de/universitaet/aktuelles/meldungen/Professor-Katharina-Hoelzle-appointed-as-new-IAT-director/'
   },
   {
-    name: 'Bettina Lotsch',
+    name: 'Ulrike Böhm',
     years: '',
     era: 'today',
-    field: 'Chemistry & Materials Science',
-    role: 'Max Planck Institute for Solid State Research · Honorary Professor, University of Stuttgart',
+    field: 'Optics & Photonics',
+    role: 'R&D Scientist and Project Manager, Corporate Research & Technology, ZEISS',
     accent: 'blue',
-    bio: 'Bettina Lotsch heads a department at the Max Planck Institute for Solid State Research in Stuttgart and has been an honorary professor at the University of Stuttgart since 2017. She develops photocatalysts that use sunlight to produce hydrogen and to convert CO₂, materials that could help the energy transition.',
-    fact: 'In 2025 she received the Leibniz Prize, Germany\'s most prestigious research award.',
-    link: 'https://www.stuttgarter-zeitung.de/wissen/erfolg-fuer-forscher-im-suedwesten-drei-leibniz-preise-gehen-nach-baden-wuerttemberg-78854240.html'
+    bio: 'Ulrike Böhm is a physicist who did her PhD at the Max Planck Institute for Biophysical Chemistry, combining two super-resolution microscopy techniques into one. After a postdoc at the NIH and building new microscopy tools at HHMI Janelia Research Campus in the US, she joined ZEISS in Oberkochen in 2022, where she works on optical technologies for imaging, metrology, lithography and quantum technology. She also runs the "Women in Research" blog, which profiles female scientists.',
+    fact: 'She was a role model at our first #WomenInSTEM networking event and joined the panel after our "Hidden Figures" movie night.',
+    link: 'https://www.linkedin.com/in/ulrikeboehm12/'
+  },
+  {
+    name: 'Karin Schönwetter',
+    years: '',
+    era: 'today',
+    field: 'Information Technology',
+    role: 'Vice President & Managing Director, Kyndryl',
+    accent: 'amber',
+    bio: 'Karin Schönwetter spent more than two decades at IBM, in roles that included Vice President Client Financing Europe and Managing Director for the Allianz Group, and she led IBM\'s Women\'s Leadership Council in the DACH region. Today she is Vice President & Managing Director at Kyndryl. She mentors young women, sits on the Diversity Advisory Board of the University of Stuttgart and speaks often about leadership and career development.',
+    fact: 'She was a role model at our first #WomenInSTEM networking event and gave a keynote on owning your unique career path at our #WomenInSTEM Festival 2026.',
+    link: 'https://www.linkedin.com/in/karin-schoenwetter/'
+  },
+  {
+    name: 'Marika Lulay',
+    years: '',
+    era: 'today',
+    field: 'Information Technology',
+    role: 'Former CEO, GFT Technologies SE',
+    accent: 'coral',
+    bio: 'Marika Lulay co-founded a CAD software company for the building industry straight after graduating, where she led the R&D team, and later held management roles at Software AG and Cambridge Technology Partners. She joined the board of the Stuttgart IT company GFT Technologies in 2002 and was its CEO from 2017 to 2024, building it into a global company with more than 10,000 employees. She has repeatedly been named one of the top 100 women in German business.',
+    fact: 'She joined the panel on leadership and diversity at our #WomenInSTEM Festival 2026.',
+    link: 'https://www.linkedin.com/in/marika-lulay/'
+  },
+  {
+    name: 'Sabine Fischer',
+    years: '',
+    era: 'today',
+    field: 'Technology & Leadership',
+    role: 'Board Director and Supervisory Board Chair; Co-Chair of bwcon',
+    accent: 'blue',
+    bio: 'Sabine Fischer studied at Stuttgart Media University and is a former member of an executive board who now works as an international board director and supervisory board chair. Since 2023 she has co-chaired the board of bwcon, the technology network of Baden-Württemberg, and serves on the regional board of FidAR, which works for equal representation of women on supervisory boards.',
+    fact: 'She joined the panel on leadership and diversity at our #WomenInSTEM Festival 2026.',
+    link: 'https://www.linkedin.com/in/safifischer/'
+  },
+  {
+    name: 'Lavinia Stiliadou',
+    years: '',
+    era: 'today',
+    field: 'Quantum Computing',
+    role: 'Research Associate, Institute of Architecture of Application Systems (IAAS), University of Stuttgart',
+    accent: 'amber',
+    bio: 'Lavinia Stiliadou is a computer scientist at the University of Stuttgart\'s Institute of Architecture of Application Systems. Her research focuses on quantum software, including low-code tools for modelling quantum algorithms and running them in hybrid cloud environments, and quantum machine learning.',
+    fact: 'She gave an introductory workshop on quantum computing at our #WomenInSTEM Festival 2026.',
+    link: 'https://www.iaas.uni-stuttgart.de/institut/team/Stiliadou-00001/'
+  },
+  {
+    name: 'Yilin Chen',
+    years: '',
+    era: 'today',
+    field: 'Artificial Intelligence',
+    role: 'Product Manager (AI/ML), AEB',
+    accent: 'blue',
+    bio: 'Yilin Chen studied at the National University of Singapore and worked in Singapore, India and Paris before moving to Stuttgart. She started her career as a data engineer and is now a product manager for AI and machine learning at AEB, a Stuttgart software company specialising in customs and global trade.',
+    fact: 'She gave a workshop on AI and STEM careers at our #WomenInSTEM Festival 2026.',
+    link: 'https://www.linkedin.com/in/chen-yilin/'
+  },
+  {
+    name: 'Laura Rothgang',
+    years: '',
+    era: 'today',
+    field: 'Entrepreneurship',
+    role: 'Head of Female Entrepreneurship and Start-up Coach, TRACES Transfer Center, University of Stuttgart',
+    accent: 'coral',
+    bio: 'Laura Rothgang founded her first start-up while studying media management at Stuttgart Media University. She later co-founded The Hempany, a food-tech company making hemp-based products. Today she coaches founders at the University of Stuttgart, including through the EXIST Women programme, and supports women in turning their ideas into companies.',
+    fact: 'She gave a workshop on female entrepreneurship at our #WomenInSTEM Festival 2026.',
+    link: 'https://www.linkedin.com/in/laura-rothgang-560762110/'
+  },
+  {
+    name: 'Ann-Kathrin Wimmer',
+    years: '',
+    era: 'today',
+    field: 'Engineering & Sustainability',
+    role: 'Research Engineer, Corporate Research, Bosch',
+    accent: 'amber',
+    bio: 'Ann-Kathrin Wimmer is an industrial engineer who did her doctorate at the Fraunhofer Institute for Chemical Technology (ICT), developing a method for designing aircraft components, such as passenger seats, with recycling in mind. She works as a research engineer in corporate research at Bosch and, since 2017, has taught Sustainable Product Design at Pforzheim University.',
+    fact: 'She gave a workshop with tips for female engineers in male-dominated environments at our #WomenInSTEM Festival 2026.',
+    link: 'https://www.linkedin.com/in/ann-kathrin-wimmer/'
+  },
+  {
+    name: 'Merve Heyne',
+    years: '',
+    era: 'today',
+    field: 'Information Technology',
+    role: 'IBM Germany Research & Development',
+    accent: 'coral',
+    bio: 'Merve Heyne studied at Ulm University and works at IBM Germany Research & Development in Böblingen, where she has handled special projects for the managing director. She describes herself as an enthusiastic problem solver and people person.',
+    fact: 'She was a role model at our first #WomenInSTEM networking event.',
+    link: 'https://www.linkedin.com/in/merve-heyne-63920619a/'
+  },
+  {
+    name: 'Katharina Deckenbach',
+    years: '',
+    era: 'today',
+    field: 'Artificial Intelligence',
+    role: 'PhD Student, ELLIS Institute Tübingen',
+    accent: 'coral',
+    bio: 'Katharina Deckenbach studied cognitive science at the University of Tübingen and machine learning at KTH in Stockholm. She is now a PhD student in AI safety at the ELLIS Institute Tübingen, researching situational awareness and reward seeking in AI models, and she leads the AI Safety Tübingen student initiative.',
+    fact: 'She gave a workshop on AI safety at our #WomenInSTEM Festival 2026.',
+    link: 'https://www.linkedin.com/in/katharina-deckenbach/'
+  },
+  {
+    name: 'Sabine Klinkner',
+    years: '',
+    era: 'today',
+    field: 'Aerospace Engineering',
+    role: 'Professor of Satellite Technology and Deputy Director, Institute of Space Systems (IRS), University of Stuttgart',
+    accent: 'blue',
+    bio: 'Sabine Klinkner studied aerospace engineering at the University of Stuttgart and wrote her PhD on payloads for the Nanokhod micro-rover. She led robotic systems development in industry before returning in 2015 to hold the Chair of Satellite Technology. She and her students design, build and operate small satellites.',
+    fact: 'She joined the panel after our "Hidden Figures" movie night.',
+    link: 'https://www.irs.uni-stuttgart.de/en/institute/team/Klinkner-00001/'
+  },
+  {
+    name: 'Grazia Lamanna',
+    years: '',
+    era: 'today',
+    field: 'Aerospace Engineering',
+    role: 'Academic Director, Institute of Aerospace Thermodynamics (ITLR), University of Stuttgart',
+    accent: 'amber',
+    bio: 'Grazia Lamanna researches fluid mechanics for rocket and propulsion technology at the University of Stuttgart, with a focus on droplet dynamics, sprays and fuel injection, the subject of her habilitation. Since 2021 she has also been the university\'s Gender Equality Officer, working to remove career barriers for women in science.',
+    fact: 'She joined the panel after our "Hidden Figures" movie night.',
+    link: 'https://www.itlr.uni-stuttgart.de/en/team/Lamanna'
+  },
+  {
+    name: 'Zamira Daw',
+    years: '',
+    era: 'today',
+    field: 'Aerospace Engineering',
+    role: 'Professor and Executive Director, Institute of Aircraft Systems (ILS), University of Stuttgart',
+    accent: 'blue',
+    bio: 'Zamira Daw spent eight years at United Technologies (later Raytheon Technologies) Research Center in Berkeley, California, most recently leading the AI Systems Engineering team. Since 2023 she has been Professor of Aircraft Systems at the University of Stuttgart, where she develops certification methods that make it possible to use AI safely in aircraft.',
+    fact: 'She joined the panel after our "Hidden Figures" movie night.',
+    link: 'https://www.ils.uni-stuttgart.de/en/team/Daw/'
   }
 ];
 
