@@ -405,6 +405,17 @@ const roleModels = [
     bio: 'Zamira Daw spent eight years at United Technologies (later Raytheon Technologies) Research Center in Berkeley, California, most recently leading the AI Systems Engineering team. Since 2023 she has been Professor of Aircraft Systems at the University of Stuttgart, where she develops certification methods that make it possible to use AI safely in aircraft.',
     fact: 'She joined the panel after our "Hidden Figures" movie night.',
     link: 'https://www.ils.uni-stuttgart.de/en/team/Daw/'
+  },
+  {
+    name: 'Fabia Bayer',
+    years: '',
+    era: 'today',
+    field: 'Nonlinear Dynamics & Cybernetics',
+    role: 'Algorithm Developer, Rolls-Royce Power Systems',
+    accent: 'blue',
+    bio: 'Fabia Bayer is an Algorithm Developer for Vibrations and Model Predictive Control at Rolls-Royce Power Systems. She earned her PhD in Nonlinear Dynamics with distinction at the University of Stuttgart, where her work stood out for its research excellence. Today she brings advanced control and dynamics methods into real-world engineering.',
+    fact: 'She shared insights on career paths in academia with students at our #WomenInSTEM Festival 2026.',
+    link: 'https://www.linkedin.com/in/fabia-bayer/'
   }
 ];
 
